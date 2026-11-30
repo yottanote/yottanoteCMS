@@ -3,7 +3,7 @@
  * yottanote.com CMS
  *
  * commonのindex
- * <br>
+ * 
  * 各ドメイン共通設定
  *
  * @author yottanote.com
