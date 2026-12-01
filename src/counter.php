@@ -3,7 +3,7 @@
  * yottanote.com CMS
  *
  * カウンター設定
- * <br>
+ * 
  * ヨタノートの独自設定あり
  *
  * @author yottanote.com
