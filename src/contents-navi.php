@@ -3,7 +3,7 @@
  * yottanote.com CMS 
  *
  * コンテンツアイテムに関連した情報を表示し別のページに案内する。
- * <br>
+ * 
  * ヨタノートの独自設定あり
  *
  * @author yottanote.com
