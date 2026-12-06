@@ -3,7 +3,7 @@
  * yottanote.com CMS
  *  
  * htmlタグ出力用関数
- * <br>
+ * 
  * 各ドメイン共通設定
  *
  * @author yottanote.com
