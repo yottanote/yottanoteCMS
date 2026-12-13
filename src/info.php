@@ -3,7 +3,7 @@
  * yottanote.com CMS
  *  
  * infoカテゴリに関連した情報
- * <br>
+ * 
  * ヨタノートの独自設定あり
  *
  * @author yottanote.com
