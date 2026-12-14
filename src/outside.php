@@ -3,7 +3,7 @@
  * yottanote.com CMS
  *
  * 外部サイトへの接続情報
- * <br>
+ * 
  * ヨタノートの独自設定あり
  *
  * @author yottanote.com
