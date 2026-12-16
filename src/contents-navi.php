@@ -16,7 +16,7 @@
 
 /*
  * 中央にあるメインコンテンツの案内
- * <br>
+ * 
  * 各ドメイン共通
  * 
  * @param array　$addressDataArray　ページアドレス情報の配列
