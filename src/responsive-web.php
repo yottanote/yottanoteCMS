@@ -3,7 +3,7 @@
  * yottanote.com CMS
  *  
  * スマートフォン用とパソコン用画面との切替を行う関数
- * <br>
+ * 
  * 各ドメイン共通設定
  *
  * @author yottanote.com
