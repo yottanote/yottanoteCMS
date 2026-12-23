@@ -686,7 +686,7 @@ function contentsPostedTextNavi($addressDataArray,$categoryIndex){
 
 /*
  * 左側コンテンツ
- * <br>
+ * 
  * yottanote.com　オリジナル
  *
  * @param array　$addressDataArray　ページアドレス情報の配列
