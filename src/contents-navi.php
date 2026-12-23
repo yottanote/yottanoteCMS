@@ -496,9 +496,9 @@ function contentsPostedImagesNavi($addressDataArray,$categoryIndex){
 
 /*
  * コンテンツ投稿画像ナビスマートフォン版
- * <br>
+ * 
  * ドメインの新着情報を表示する
- * <br>
+ * 
  * 各ドメイン共通
  * 
  * @param array　$addressDataArray ページアドレス情報の配列
